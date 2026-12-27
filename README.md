@@ -7,7 +7,7 @@ The project demonstrates how data moves from source systems through ingestion, t
 
 ## 🏗️ Architecture
 
-![Walmart Data Engineering Architecture](docs/architecture.png)
+<img width="1366" height="875" alt="Walmart Data Pipeline - animated LinkedIn" src="https://github.com/user-attachments/assets/9f557f0f-9455-4ac7-9690-c30fb295eea4" />
 
 ### Technology Stack
 
@@ -29,10 +29,14 @@ The project demonstrates how data moves from source systems through ingestion, t
 - Used GitHub Copilot with Neon MCP for natural-language database interaction.
 - Created and managed the source database schema.
 
+<img width="1917" height="1078" alt="Screenshot 2026-12-27 120253" src="https://github.com/user-attachments/assets/65acda7f-4f42-4c78-bfcc-84ff93fd338b" />
+
 ### 2. Data Ingestion – Databricks
 - Connected the source database to Databricks.
 - Implemented incremental data ingestion using `updated_at` as the cursor column.
 - Used a watermark-based approach to identify new and modified records.
+
+<img width="1911" height="930" alt="image" src="https://github.com/user-attachments/assets/1ff0b29f-182c-47cf-ada0-0f3ca927c717" />
 
 ### 3. Bronze Layer
 - Ingested raw source data into Databricks.
@@ -53,6 +57,8 @@ The project demonstrates how data moves from source systems through ingestion, t
 - Implemented data quality tests.
 - Explored snapshots and historical data tracking.
 
+<img width="1633" height="986" alt="Screenshot 2026-12-23 163105" src="https://github.com/user-attachments/assets/3f24db3c-6d80-4888-ba09-c4ee01cbd191" />
+
 ### 7. Apache Airflow – Orchestration
 - Designed workflow orchestration using Airflow DAGs.
 - Managed task dependencies and pipeline execution.
@@ -67,31 +73,6 @@ The project demonstrates how data moves from source systems through ingestion, t
 - Data Quality and Validation
 - Data Transformation and Modelling
 - Workflow Orchestration
-
-## 📁 Project Structure
-
-```text
-Walmart-Data-Engineering/
-│
-├── airflow/
-│   └── dags/
-│
-├── databricks/
-│   └── notebooks/
-│
-├── dbt/
-│   └── models/
-│
-├── data/
-│
-├── docs/
-│   └── architecture.png
-│
-├── README.md
-└── .gitignore
-```
-
-*Update this structure to match the actual repository folders.*
 
 ## 🔐 Configuration
 
